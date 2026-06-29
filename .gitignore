@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+*.pkl
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+.DS_Store
+data/processed_fx_data.csv
